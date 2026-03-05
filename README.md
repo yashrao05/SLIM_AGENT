@@ -30,4 +30,4 @@ Start services:
 uvicorn registry_server.registry:app --port 8500
 uvicorn slim_gateway.gateway:app --port 9000
 uvicorn agent_B.agent:app --port 8001
-python -m agent_A.agent
+python -m agent_A.agent"# SLIM_AGENT" 
